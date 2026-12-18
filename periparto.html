@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidade do aplicativo PeriParto Plus. Sem necessidade de login, sem cadastro, sem propagandas e sem armazenamento de dados pessoais do usuário.">
+  <meta name="theme-color" content="#2B7BBB">
+  <title>Política de Privacidade — PeriParto Plus</title>
+  <style>
+    :root {
+      --primary: #2B7BBB;
+      --primary-dark: #1E5F94;
+      --secondary: #E91E63;
+      --secondary-soft: #FDF2F5;
+      --secondary-border: #F5C2D3;
+      --tertiary-fixed: #CBE6FF;
+      --surface-soft-blue: #EDF5FC;
+      --surface-container: #E7EEFF;
+      --navy-dark: #0F294A;
+      --navy: #1A365D;
+      --on-surface: #001B3C;
+      --on-surface-variant: #404750;
+      --text-muted: #64748B;
+      --bg: #F9F9FF;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --success: #10B981;
+      --success-soft: #ECFDF5;
+      --success-border: #A7F3D0;
+      --shadow-sm: 0 2px 8px rgba(26, 54, 93, 0.05);
+      --shadow-md: 0 8px 24px rgba(15, 41, 74, 0.08);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --max-width: 920px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--on-surface-variant);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.15s ease;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--navy-dark);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy-dark);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      z-index: 100;
+      border-radius: 0 0 var(--radius-sm) 0;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(160deg, var(--tertiary-fixed) 0%, #DFEFFD 55%, var(--surface-soft-blue) 100%);
+      border-bottom: 1px solid #C8DFF5;
+      border-bottom-left-radius: 32px;
+      border-bottom-right-radius: 32px;
+      padding: 48px 20px 56px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--card);
+      color: var(--primary-dark);
+      border: 1px solid #CFE3F7;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-pill svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--primary);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      line-height: 1.18;
+      color: var(--navy-dark);
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .hero-subtitle {
+      margin: 0 auto 22px;
+      max-width: 680px;
+      font-size: clamp(1rem, 2vw, 1.12rem);
+      color: var(--navy);
+      opacity: 0.92;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 14px;
+      font-size: 0.88rem;
+      color: var(--navy);
+    }
+
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(43, 123, 187, 0.22);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-weight: 600;
+    }
+
+    .meta-badge svg {
+      width: 15px;
+      height: 15px;
+      color: var(--success);
+      flex-shrink: 0;
+    }
+
+    .meta-badge.lgpd svg {
+      color: var(--secondary);
+    }
+
+    /* Main container */
+    .container {
+      max-width: var(--max-width);
+      margin: -28px auto 0;
+      padding: 0 20px 56px;
+    }
+
+    /* Summary Highlight Cards */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .highlight-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .highlight-card.accent-pink {
+      border-top-color: var(--secondary);
+    }
+
+    .highlight-card.accent-green {
+      border-top-color: var(--success);
+    }
+
+    .highlight-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-soft-blue);
+      color: var(--primary);
+    }
+
+    .highlight-card.accent-pink .highlight-icon {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+
+    .highlight-card.accent-green .highlight-icon {
+      background: var(--success-soft);
+      color: #047857;
+    }
+
+    .highlight-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .highlight-card h2 {
+      margin: 0;
+      font-size: 1.02rem;
+      line-height: 1.3;
+      color: var(--navy-dark);
+      font-weight: 700;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--on-surface-variant);
+    }
+
+    /* Quick TOC */
+    .toc-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .toc-title svg {
+      width: 18px;
+      height: 18px;
+      color: var(--primary);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 24px;
+    }
+
+    .toc-list a {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.93rem;
+      font-weight: 500;
+      padding: 4px 0;
+    }
+
+    .toc-list a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .toc-num {
+      display: inline-block;
+      min-width: 22px;
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.85rem;
+    }
+
+    /* Content Sections */
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 20px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #EEF2F7;
+    }
+
+    .section-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface-soft-blue);
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-card h2 {
+      margin: 0;
+      font-size: 1.24rem;
+      line-height: 1.3;
+      color: var(--navy-dark);
+      font-weight: 700;
+    }
+
+    .section-card p {
+      margin: 0 0 12px;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    .section-card li {
+      margin-bottom: 8px;
+    }
+
+    .section-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card strong {
+      color: var(--on-surface);
+      font-weight: 700;
+    }
+
+    /* Callouts */
+    .callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+
+    .callout svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .callout-blue {
+      background: var(--surface-soft-blue);
+      border: 1px solid var(--tertiary-fixed);
+      color: var(--navy);
+    }
+
+    .callout-blue svg {
+      color: var(--primary);
+    }
+
+    .callout-pink {
+      background: var(--secondary-soft);
+      border: 1px solid var(--secondary-border);
+      color: var(--navy);
+    }
+
+    .callout-pink svg {
+      color: var(--secondary);
+    }
+
+    .callout-green {
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      color: #064E3B;
+    }
+
+    .callout-green svg {
+      color: #059669;
+    }
+
+    .callout p {
+      margin: 0;
+    }
+
+    /* Table for summary */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 4px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft-blue);
+      color: var(--navy-dark);
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .status-no {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #047857;
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .status-session {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--primary-dark);
+      background: var(--surface-soft-blue);
+      border: 1px solid var(--tertiary-fixed);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Responsible / Contact box */
+    .credentials-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .doctor-name {
+      margin: 0 0 2px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+    }
+
+    .crm-line {
+      margin: 0 0 12px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .specialty-tag {
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .app-meta-list {
+      margin: 12px 0 0;
+      padding: 12px 0 0;
+      border-top: 1px dashed var(--border);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 16px;
+      font-size: 0.89rem;
+    }
+
+    .app-meta-list div {
+      color: var(--on-surface-variant);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-container);
+      color: var(--navy-dark);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    /* Footer */
+    footer {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 12px 20px 44px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-divider {
+      width: 48px;
+      height: 4px;
+      border-radius: 2px;
+      background: #C0C7D2;
+      opacity: 0.6;
+      margin: 0 auto 18px;
+    }
+
+    .footer-seal {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .footer-seal svg {
+      width: 16px;
+      height: 16px;
+      color: var(--primary);
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+
+    .back-to-top {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 760px) {
+      .hero {
+        padding: 36px 16px 48px;
+        border-bottom-left-radius: 24px;
+        border-bottom-right-radius: 24px;
+      }
+
+      .container {
+        padding: 0 14px 40px;
+      }
+
+      .highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .toc-list,
+      .app-meta-list {
+        grid-template-columns: 1fr;
+      }
+
+      .section-card {
+        padding: 20px 18px;
+      }
+
+      .toc-card {
+        padding: 18px;
+      }
+    }
+
+    /* Print-friendly */
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111827;
+        font-size: 11pt;
+        line-height: 1.5;
+      }
+
+      .hero {
+        background: #FFFFFF;
+        border-radius: 0;
+        border-bottom: 2px solid var(--navy-dark);
+        box-shadow: none;
+        padding: 16px 0;
+      }
+
+      .container {
+        margin: 16px auto 0;
+        padding: 0;
+      }
+
+      .highlights-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+
+      .highlight-card,
+      .section-card,
+      .toc-card {
+        box-shadow: none;
+        break-inside: avoid;
+        border-color: #CBD5E1;
+      }
+
+      .toc-card,
+      .back-to-top,
+      .skip-link {
+        display: none;
+      }
+
+      a {
+        color: #111827;
+        text-decoration: none;
+      }
+
+      footer {
+        padding: 16px 0 0;
+      }
+    }
+  </style>
+</head>
+<body id="topo">
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-pill" aria-label="Aplicativo PeriParto Plus">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="M9 12l2 2 4-4"/>
+        </svg>
+        <span>PeriParto Plus • Documento Oficial</span>
+      </div>
+
+      <h1>Política de Privacidade</h1>
+      <p class="hero-subtitle">
+        Transparência total sobre o funcionamento do aplicativo <strong>PeriParto Plus</strong>: acesso livre sem necessidade de login, zero propagandas e nenhum armazenamento de dados pessoais do usuário.
+      </p>
+
+      <div class="meta-row">
+        <span class="meta-badge lgpd">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          Conformidade com a LGPD (Lei nº 13.709/2018)
+        </span>
+        <span class="meta-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          Última atualização: 18 de dezembro de 2026
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container">
+    <!-- Destaques principais -->
+    <section class="highlights-grid" aria-label="Resumo de privacidade">
+      <article class="highlight-card">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="8.5" cy="7" r="4"/>
+            <line x1="18" y1="8" x2="23" y2="13"/>
+            <line x1="23" y1="8" x2="18" y2="13"/>
+          </svg>
+        </div>
+        <h2>Sem Login e Sem Cadastro</h2>
+        <p>Não é necessário criar conta, fazer login ou fornecer e-mail, senha, nome, telefone ou CPF para utilizar qualquer recurso do aplicativo.</p>
+      </article>
+
+      <article class="highlight-card accent-pink">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+          </svg>
+        </div>
+        <h2>Zero Propaganda e Rastreamento</h2>
+        <p>O aplicativo não exibe anúncios/propagandas e não integra SDKs publicitários, cookies de rastreamento ou ferramentas de análise que armazenem dados do usuário.</p>
+      </article>
+
+      <article class="highlight-card accent-green">
+        <div class="highlight-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+            <line x1="4" y1="4" x2="20" y2="20"/>
+          </svg>
+        </div>
+        <h2>Sem Banco de Dados de Usuários</h2>
+        <p>Não armazenamos informações pessoais, perfis de uso ou histórico clínico em servidores próprios nem de forma permanente no seu dispositivo.</p>
+      </article>
+    </section>
+
+    <!-- Índice rápido -->
+    <nav class="toc-card" aria-label="Índice da Política de Privacidade">
+      <h2 class="toc-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"/>
+          <line x1="8" y1="12" x2="21" y2="12"/>
+          <line x1="8" y1="18" x2="21" y2="18"/>
+          <line x1="3" y1="6" x2="3.01" y2="6"/>
+          <line x1="3" y1="12" x2="3.01" y2="12"/>
+          <line x1="3" y1="18" x2="3.01" y2="18"/>
+        </svg>
+        Navegação rápida
+      </h2>
+      <ol class="toc-list">
+        <li><a href="#sobre"><span class="toc-num">01</span> Sobre o Aplicativo</a></li>
+        <li><a href="#sem-login"><span class="toc-num">02</span> Ausência de Login e Coleta de Dados</a></li>
+        <li><a href="#sem-propaganda"><span class="toc-num">03</span> Ausência de Propagandas e Rastreadores</a></li>
+        <li><a href="#assistente-ia"><span class="toc-num">04</span> Assistente de IA e Processamento Transitório</a></li>
+        <li><a href="#permissoes"><span class="toc-num">05</span> Permissões e Links Externos</a></li>
+        <li><a href="#lgpd-cfm"><span class="toc-num">06</span> Conformidade com a LGPD e o CFM</a></li>
+        <li><a href="#aviso-clinico"><span class="toc-num">07</span> Aviso Clínico e Responsabilidade</a></li>
+        <li><a href="#menores"><span class="toc-num">08</span> Público-Alvo e Proteção de Menores</a></li>
+        <li><a href="#alteracoes"><span class="toc-num">09</span> Alterações nesta Política</a></li>
+        <li><a href="#contato"><span class="toc-num">10</span> Responsabilidade Técnica e Contato</a></li>
+      </ol>
+    </nav>
+
+    <!-- Seção 1 -->
+    <section id="sobre" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">01</span>
+        <h2>Sobre o Aplicativo</h2>
+      </div>
+      <p>
+        O <strong>PeriParto Plus</strong> é um guia clínico interprofissional baseado no <em>Protocolo Interprofissional de Cuidados e Gerenciamento em Analgesia do Parto Normal</em> do Hospital Universitário Professor Alberto Antunes (HUPAA).
+      </p>
+      <p>
+        Seu objetivo é auxiliar médicos anestesiologistas e demais profissionais da saúde que prestam assistência às gestantes em trabalho de parto, reunindo protocolos clínicos sobre abordagem inicial, métodos não farmacológicos, métodos farmacológicos (técnica anestésica, manutenção da analgesia e cuidados pós-analgesia), revisão da literatura científica e um assistente de apoio baseado em evidências.
+      </p>
+      <p>
+        Esta Política de Privacidade descreve, de forma direta e transparente, como o aplicativo trata informações durante o uso e reforça o nosso compromisso com a privacidade e a proteção de dados.
+      </p>
+    </section>
+
+    <!-- Seção 2 -->
+    <section id="sem-login" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">02</span>
+        <h2>Ausência de Login, Cadastro e Coleta de Dados Pessoais</h2>
+      </div>
+      <p>
+        O <strong>PeriParto Plus</strong> foi projetado para ser utilizado de forma imediata e anônima. <strong>O usuário não precisa fazer login, criar conta ou se autenticar</strong> em nenhuma área do aplicativo.
+      </p>
+      <div class="callout callout-green">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+        <p><strong>Resumo direto:</strong> nenhum formulário de cadastro, nenhum login com e-mail/senha ou redes sociais, e nenhuma coleta de dados pessoais identificáveis.</p>
+      </div>
+      <p>Especificamente, o aplicativo <strong>não solicita, não coleta e não armazena</strong>:</p>
+      <ul>
+        <li>Nome completo, CPF, RG, CRM ou qualquer documento de identificação;</li>
+        <li>Endereço de e-mail, número de telefone, endereço residencial ou credenciais de acesso;</li>
+        <li>Dados de localização precisa ou aproximada (GPS);</li>
+        <li>Lista de contatos, fotos, arquivos pessoais ou identificadores biométricos;</li>
+        <li>Informações financeiras, de pagamento ou histórico de navegação fora do aplicativo.</li>
+      </ul>
+    </section>
+
+    <!-- Seção 3 -->
+    <section id="sem-propaganda" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">03</span>
+        <h2>Ausência de Propagandas, Anúncios e Tecnologias de Rastreamento</h2>
+      </div>
+      <p>
+        O <strong>PeriParto Plus</strong> <strong>não possui qualquer tipo de propaganda ou publicidade</strong> (banners, pop-ups, vídeos patrocinados, conteúdo promocional ou ofertas direcionadas).
+      </p>
+      <p>
+        Também <strong>não utilizamos</strong> nenhuma tecnologia de terceiros que colete, armazene ou compartilhe informações do usuário para fins comerciais ou de rastreamento, incluindo:
+      </p>
+      <ul>
+        <li>Redes de anúncios ou SDKs publicitários (como identificadores de publicidade);</li>
+        <li>Cookies de rastreamento, pixels de acompanhamento ou <em>fingerprinting</em> de dispositivo;</li>
+        <li>Ferramentas de análise comportamental, telemetria de uso ou criação de perfil do usuário;</li>
+        <li>Venda, aluguel, cessão ou compartilhamento de dados com anunciantes ou corretores de dados.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Recurso / Prática</th>
+              <th>Status no App</th>
+              <th>Detalhamento</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Login / Conta de usuário</td>
+              <td><span class="status-no">Não utiliza</span></td>
+              <td>Acesso totalmente aberto ao conteúdo clínico sem autenticação.</td>
+            </tr>
+            <tr>
+              <td>Propagandas / Anúncios</td>
+              <td><span class="status-no">Não possui</span></td>
+              <td>Sem banners, redes publicitárias ou anúncios personalizados.</td>
+            </tr>
+            <tr>
+              <td>Rastreadores / Cookies de terceiros</td>
+              <td><span class="status-no">Não utiliza</span></td>
+              <td>Sem SDKs de analytics, rastreamento ou criação de perfil.</td>
+            </tr>
+            <tr>
+              <td>Banco de dados de usuários</td>
+              <td><span class="status-no">Não possui</span></td>
+              <td>Nenhum dado pessoal ou conversa é gravado em banco de dados.</td>
+            </tr>
+            <tr>
+              <td>Assistente de IA (Chat)</td>
+              <td><span class="status-session">Somente sessão</span></td>
+              <td>Processamento em tempo real e histórico temporário na memória do app.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Seção 4 -->
+    <section id="assistente-ia" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">04</span>
+        <h2>Assistente de IA e Processamento Transitório</h2>
+      </div>
+      <p>
+        Para auxiliar dúvidas sobre o aplicativo e questões clínicas relacionadas à analgesia e aos cuidados no periparto, o <strong>PeriParto Plus</strong> disponibiliza o <strong>Assistente de IA (Chat)</strong>. Seu funcionamento segue o princípio de minimização de dados e processamento transitório:
+      </p>
+      <ul>
+        <li><strong>Envio estritamente necessário:</strong> ao enviar uma pergunta, apenas o texto digitado (e o contexto das mensagens da conversa atual) é transmitido de forma transitória ao servidor <em>stateless</em> (sem estado e sem banco de dados) do aplicativo.</li>
+        <li><strong>Consulta científica em tempo real:</strong> o servidor consulta bases científicas públicas do NCBI (<em>PubMed</em>, <em>PubMed Central</em> e <em>NCBI Bookshelf</em>) e utiliza processamento de linguagem natural para formular respostas fundamentadas na literatura.</li>
+        <li><strong>Sem persistência no servidor:</strong> o backend não mantém contas de usuários e não grava o histórico das conversas em banco de dados próprio.</li>
+        <li><strong>Histórico apenas na sessão atual:</strong> no dispositivo, as mensagens permanecem somente em memória temporária enquanto a sessão estiver ativa. Você pode apagar todo o histórico a qualquer momento tocando no botão <strong>“Limpar”</strong> no cabeçalho do chat; ao encerrar o aplicativo, a conversa é descartada.</li>
+        <li><strong>Proteção preventiva no envio:</strong> o aplicativo exibe diretrizes de uso e privacidade antes do primeiro envio e possui alerta preventivo caso detecte um padrão semelhante a CPF no texto digitado.</li>
+      </ul>
+
+      <div class="callout callout-pink">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        <p><strong>Orientação importante ao profissional:</strong> por privacidade, ética médica e conformidade com a LGPD, <strong>nunca insira dados pessoais ou identificáveis de pacientes</strong> no Assistente de IA — como nome completo, CPF, número de prontuário, data de nascimento completa ou endereço. Utilize sempre descrições clínicas anonimizadas.</p>
+      </div>
+    </section>
+
+    <!-- Seção 5 -->
+    <section id="permissoes" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">05</span>
+        <h2>Permissões do Dispositivo e Links Externos</h2>
+      </div>
+      <p>
+        O aplicativo utiliza o <strong>acesso à internet</strong> exclusivamente para viabilizar a comunicação com o serviço do Assistente de IA e para permitir a abertura de referências científicas quando o usuário optar por acessá-las.
+      </p>
+      <p>
+        O <strong>PeriParto Plus</strong> não solicita nem utiliza acesso à câmera, ao microfone, ao GPS/localização ou à agenda de contatos do dispositivo.
+      </p>
+      <p>
+        Algumas telas de evidências e respostas do Assistente de IA podem apresentar links para artigos e documentos científicos externos (como publicações indexadas no <em>PubMed</em>, <em>PMC</em> e <em>NCBI Bookshelf</em>). Ao tocar em um link externo, ele é aberto no navegador do seu dispositivo, ficando sujeito às políticas de privacidade e aos termos de uso do respectivo portal de terceiros, sobre os quais não temos controle.
+      </p>
+    </section>
+
+    <!-- Seção 6 -->
+    <section id="lgpd-cfm" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">06</span>
+        <h2>Conformidade com a LGPD e Diretrizes do CFM</h2>
+      </div>
+      <p>
+        A arquitetura do <strong>PeriParto Plus</strong> adota os princípios de <strong>privacidade desde a concepção</strong> (<em>privacy by design</em>) e <strong>minimização de dados</strong>, em consonância com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong> e com as diretrizes éticas e de sigilo profissional do <strong>Conselho Federal de Medicina (CFM)</strong>.
+      </p>
+      <p>
+        Por não exigir login, não exibir propagandas, não rastrear usuários e não manter banco de dados com informações pessoais identificáveis, o aplicativo não realiza tratamento persistente de dados pessoais nem comercialização de informações dos seus usuários.
+      </p>
+    </section>
+
+    <!-- Seção 7 -->
+    <section id="aviso-clinico" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">07</span>
+        <h2>Aviso Clínico e Limitação de Responsabilidade</h2>
+      </div>
+      <div class="callout callout-blue">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" y1="16" x2="12" y2="12"/>
+          <line x1="12" y1="8" x2="12.01" y2="8"/>
+        </svg>
+        <p><strong>Ferramenta de apoio à decisão clínica:</strong> o conteúdo deste aplicativo destina-se ao suporte técnico-científico e não substitui a avaliação clínica obstétrica e anestésica individualizada, o julgamento profissional do médico responsável nem os desejos informados da parturiente.</p>
+      </div>
+      <p>
+        A conduta assistencial deve sempre considerar as condições clínicas específicas de cada gestante, os protocolos institucionais vigentes e a autonomia da paciente.
+      </p>
+    </section>
+
+    <!-- Seção 8 -->
+    <section id="menores" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">08</span>
+        <h2>Público-Alvo e Proteção de Menores</h2>
+      </div>
+      <p>
+        O <strong>PeriParto Plus</strong> é uma ferramenta técnica voltada exclusivamente a médicos anestesiologistas e demais profissionais da saúde envolvidos no cuidado obstétrico e no alívio da dor no parto.
+      </p>
+      <p>
+        O aplicativo não se destina a crianças ou adolescentes e, conforme descrito nesta política, não coleta intencionalmente dados pessoais de menores de idade (nem de quaisquer outros usuários).
+      </p>
+    </section>
+
+    <!-- Seção 9 -->
+    <section id="alteracoes" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">09</span>
+        <h2>Alterações nesta Política</h2>
+      </div>
+      <p>
+        Esta Política de Privacidade poderá ser atualizada periodicamente para refletir evoluções técnicas do aplicativo ou adequações legais e regulatórias. Sempre que houver alterações relevantes, a versão atualizada será publicada nesta mesma página, com a respectiva data de revisão indicada no topo do documento.
+      </p>
+    </section>
+
+    <!-- Seção 10 -->
+    <section id="contato" class="section-card">
+      <div class="section-header">
+        <span class="section-badge">10</span>
+        <h2>Responsabilidade Técnica e Contato</h2>
+      </div>
+      <p>
+        Para esclarecimentos sobre esta Política de Privacidade, sobre o conteúdo clínico ou sobre o funcionamento do aplicativo, utilize os canais oficiais de suporte disponibilizados na página do aplicativo nas respectivas lojas (Google Play Store e Apple App Store).
+      </p>
+
+      <div class="credentials-box">
+        <p class="doctor-name">Dra. Roberta Ribeiro Brandão Caldas</p>
+        <p class="crm-line">CRM 5132 - AL</p>
+        <div class="tag-row">
+          <span class="specialty-tag">ANESTESIOLOGIA • RQE 4117</span>
+          <span class="specialty-tag">MEDICINA INTENSIVA • RQE 2936</span>
+        </div>
+
+        <div class="app-meta-list">
+          <div><strong>Aplicativo:</strong> PeriParto Plus</div>
+          <div><strong>Desenvolvimento:</strong> NanoDev / Carlos W. Gama</div>
+          <div><strong>Identificador Android:</strong> <code>br.com.nanodev.peri_parto2</code></div>
+          <div><strong>Identificador iOS:</strong> <code>br.com.nanodev.periparto</code></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-divider" aria-hidden="true"></div>
+    <div class="footer-seal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <path d="M9 12l2 2 4-4"/>
+      </svg>
+      <span>Aplicativo Médico Oficial</span>
+    </div>
+    <p><strong>PeriParto Plus</strong> — Cuidado Centrado na Parturiente</p>
+    <p>Uso restrito como ferramenta de apoio à decisão clínica. Não substitui o exame individualizado e o julgamento médico.</p>
+    <a class="back-to-top" href="#topo">Voltar ao topo ↑</a>
+  </footer>
+</body>
+</html>
